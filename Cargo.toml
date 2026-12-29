@@ -5,8 +5,8 @@ edition = "2024"
 rust-version = "1.100"
 authors = ["Joseph Quinn <quinn.josephr@proton.me>"]
 license = "Apache-2.0"
-repository = "https://github.com/quinnjr/armature-rhai"
-homepage = "https://quinnjr.github.io/armature"
+repository = "https://github.com/armature-framework/armature-rhai"
+homepage = "https://armature-framework.github.io/armature"
 description = "Rhai scripting language integration for Armature - write handlers in Rhai"
 keywords = ["rhai", "scripting", "web", "embedded", "dsl"]
 categories = ["web-programming", "development-tools"]
@@ -34,8 +34,8 @@ thiserror = "2.0"
 
 # Utilities
 tracing = "0.1"
-parking_lot = "0.12"
-notify = { version = "8.2", optional = true }
+parking_lot = "0.13"
+notify = { version = "9.0", optional = true }
 dashmap = "6.2"
 
 [dev-dependencies]
